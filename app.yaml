@@ -1,0 +1,8 @@
+id: pinecam_feishu_bot
+name: PineCAM Feishu Bot
+name[zh]: 松果CAM 伪装机器人
+version: 1.1.1
+icon: assets/icon.png
+author: PineaLab
+desc: A Feishu helpdesk bot for PineCAM / MaixCAM2 with a touchscreen mini-Feishu UI, soft keyboard, human takeover, optional AI auto-reply, calendar, docs, OCR, selfie and TTS.
+desc[zh]: 板载 640×480 小飞书界面 + 软键盘：默认真人回复，消息转发到板子界面，你亲手打字、机器人替你原样发出；每个会话可单独打开「AI 代回」。另含会议日程、云文档、OCR、自拍、语音和板子状态。

@@ -1,0 +1,9 @@
+# 版本按板上实测（Python 3.13.2 / aarch64，2026-12-20）锁定；升级依赖请重新验证
+lark-oapi==1.9.0
+requests==2.34.2
+PyYAML==6.0.5
+python-dotenv==1.2.4
+Pillow==13.0.0
+tzdata==2026.6
+# 板子上如果没有 MaixPy 摄像头，再装下面这个（aarch64 用 headless 版）
+# opencv-python-headless>=4.8.0
